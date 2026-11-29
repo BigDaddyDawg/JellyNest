@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T23:27:09Z",
+  "generated": "2026-11-29T21:59:40Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -13,10 +13,9 @@
       "blurb": "Fresh arrivals are on the way! New Jellycat toys and Amuseables are getting ready for their big debut. Keep your eyes peeled…",
       "productUrl": "https://us.jellycat.com/collections/coming-soon",
       "releaseDate": null,
-      "revealedCount": 2,
+      "revealedCount": 1,
       "gallery": [
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2161/54422/SMG2CAT__99563.1795465608.jpg"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg"
       ],
       "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg"
     },
@@ -27,7 +26,7 @@
       "blurb": "It’s official: new Jellycat toys have landed! Cheeky Amuseables, luxury gifts, Jellycat bags and charms... Who will you discover?",
       "productUrl": "https://us.jellycat.com/new",
       "releaseDate": null,
-      "revealedCount": 38,
+      "revealedCount": 39,
       "gallery": [
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2086/53759/A2SBOOT__19472.1787753488.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2088/53783/A4BCBG__57806.1787753522.jpg",
@@ -74,23 +73,6 @@
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg",
       "url": "https://us.jellycat.com/yummy-bunny/",
       "blurb": "Yummy Bunny Mint is full of curiosity, and so cute you won't want to leave them anywhere! In ruffled, mint-green fur..."
-    },
-    {
-      "id": 2161,
-      "fullName": "Smudge Cream Cat",
-      "name": "Smudge Cream Cat",
-      "version": "Coming soon",
-      "rarity": "Preview",
-      "setCode": "coming-soon",
-      "setName": "Coming Soon",
-      "story": "All Soft Toys",
-      "type": "Soft Toy",
-      "color": "",
-      "sku": "SMG2CAT",
-      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2161/54422/SMG2CAT__99563.1795465608.jpg",
-      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2161/54422/SMG2CAT__99563.1795465608.jpg",
-      "url": "https://us.jellycat.com/smudge-cat/",
-      "blurb": "Smudge Cream Cat is living the dream as a character model for artists. His unique talent, which makes him so in demand?..."
     },
     {
       "id": 2086,
@@ -737,6 +719,23 @@
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2159/54374/PEN6J__01175.1793823966.jpg",
       "url": "https://us.jellycat.com/shuffly-penguin/",
       "blurb": "Shuffly Penguin has a fine pair of lungs, which he’s used to beat all sorts of records: lowest note sung, longest time..."
+    },
+    {
+      "id": 2161,
+      "fullName": "Smudge Cream Cat",
+      "name": "Smudge Cream Cat",
+      "version": "New",
+      "rarity": "New",
+      "setCode": "new",
+      "setName": "New Arrivals",
+      "story": "All Soft Toys",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "SMG2CAT",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2161/54556/SMG2CAT__43250.1795811154.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2161/54556/SMG2CAT__43250.1795811154.jpg",
+      "url": "https://us.jellycat.com/smudge-cat/",
+      "blurb": "Smudge Cream Cat is living the dream as a character model for artists. His unique talent, which makes him so in demand?..."
     }
   ],
   "news": [
@@ -747,14 +746,6 @@
       "summary": "Yummy Bunny Mint is full of curiosity, and so cute you won't want to leave them anywhere! In ruffled, mint-green fur...",
       "url": "https://us.jellycat.com/yummy-bunny/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1437/46426/YUM6MINB__15698.1794323918.jpg"
-    },
-    {
-      "title": "Smudge Cream Cat",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Smudge Cream Cat is living the dream as a character model for artists. His unique talent, which makes him so in demand?...",
-      "url": "https://us.jellycat.com/smudge-cat/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2161/54422/SMG2CAT__99563.1795465608.jpg"
     },
     {
       "title": "Amuseables Perta Snow Boot",
@@ -835,6 +826,14 @@
       "summary": "A stylistic nod to Leola Bear herself – the artistic Jellycat behind all of Bartholomew Bear’s costumes – the Leola...",
       "url": "https://us.jellycat.com/leola-bear-ring-rattle/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2110/53917/BARL4RR__87435.1789679127.png"
+    },
+    {
+      "title": "Leola Bear Soother",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Influenced by Leola Bear's love of exploring new places for creative inspiration, the Leola Bear Soother features a...",
+      "url": "https://us.jellycat.com/leola-bear-soother/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2111/53922/STH4BARL__11274.1789679134.png"
     }
   ],
   "leaks": [
