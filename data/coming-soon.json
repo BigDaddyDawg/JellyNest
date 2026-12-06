@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:59:18Z",
+  "generated": "2026-12-06T22:12:55Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -49,14 +49,14 @@
       "blurb": "Jellycat favorites return. From long-missed soft toys to popular Amuseables, these companions won’t stay for long – catch them before they’re gone again!",
       "productUrl": "https://us.jellycat.com/collections/back-in-stock",
       "releaseDate": null,
-      "revealedCount": 27,
+      "revealedCount": 28,
       "gallery": [
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/114/40944/A6BE__18474.1727974965.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/126/53897/A2BC__75820.1789644375.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/138/51531/A2CL__83625.1762489562.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/163/48556/A2SCL__15428.1749467849.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/224/40999/A6EC__36544.1727975036.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/237/48696/A6PE__41727.1749765441.jpg"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/237/48696/A6PE__41727.1749765441.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/290/41297/AS6T__00675.1727975411.jpg"
       ],
       "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/114/40944/A6BE__18474.1727974965.jpg"
     }
@@ -162,7 +162,7 @@
       "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2170/54583/MP4SKIP__31208.1796259281.jpg",
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2170/54583/MP4SKIP__31208.1796259281.jpg",
       "url": "https://us.jellycat.com/skipson-lamb-musical-pull/",
-      "blurb": "Perfect for tiny dreamers, the Skipson Lamb Musical Pull plays a soft lullaby to help ease little ones into sleep. ..."
+      "blurb": "Perfect for tiny dreamers, the Skipson Lamb Musical Pull plays a soft lullaby to help ease little ones into sleep..."
     },
     {
       "id": 2171,
@@ -298,7 +298,7 @@
       "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2178/54620/A4CRMR__11430.1796259317.jpg",
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2178/54620/A4CRMR__11430.1796259317.jpg",
       "url": "https://us.jellycat.com/amuseables-croque-monsieur/",
-      "blurb": "Happy-go-lucky Amuseables Croque Monsieur adores his better half, Croque Madame. They met at university and have been..."
+      "blurb": "Happy-go-lucky Amuseables Croque Monsieur adores his better half, Croque Madame.They met at university and have been..."
     },
     {
       "id": 2179,
@@ -315,7 +315,7 @@
       "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2179/54636/A2RING__80321.1796259332.jpg",
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2179/54636/A2RING__80321.1796259332.jpg",
       "url": "https://us.jellycat.com/amuseables-sapphire-ring/",
-      "blurb": "As a strong, independent woman, Amuseables Sapphire Ring has proposals down to a fine art.  \\n\\n“Let’s eat at that cosy..."
+      "blurb": "As a strong, independent woman, Amuseables Sapphire Ring has proposals down to a fine art.“Let’s eat at that cosy cafe..."
     },
     {
       "id": 2181,
@@ -349,7 +349,7 @@
       "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2182/54624/A4CRMD__67795.1796259321.jpg",
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2182/54624/A4CRMD__67795.1796259321.jpg",
       "url": "https://us.jellycat.com/amuseables-croque-madame/",
-      "blurb": "Amuseables Croque Madame may be self-sufficient, but she’s still rather glad she found someone like Croque Monsieur..."
+      "blurb": "Amuseables Croque Madame may be self-sufficient, but she’s still rather glad she found someone like Croque Monsieur.At..."
     },
     {
       "id": 2183,
@@ -366,7 +366,7 @@
       "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2183/54616/A2PRSE__80005.1796259312.jpg",
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2183/54616/A2PRSE__80005.1796259312.jpg",
       "url": "https://us.jellycat.com/amuseables-potted-rose/",
-      "blurb": "This Valentine’s, Amuseables Potted Rose is determined not to be some token gesture; he’s determined to make one.\\nHe’s..."
+      "blurb": "This Valentine’s, Amuseables Potted Rose is determined not to be some token gesture; he’s determined to make one.He’s..."
     },
     {
       "id": 2184,
@@ -1094,7 +1094,7 @@
       "title": "Skipson Lamb Musical Pull",
       "date": "",
       "category": "New Arrivals",
-      "summary": "Perfect for tiny dreamers, the Skipson Lamb Musical Pull plays a soft lullaby to help ease little ones into sleep. ...",
+      "summary": "Perfect for tiny dreamers, the Skipson Lamb Musical Pull plays a soft lullaby to help ease little ones into sleep...",
       "url": "https://us.jellycat.com/skipson-lamb-musical-pull/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2170/54583/MP4SKIP__31208.1796259281.jpg"
     },
