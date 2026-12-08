@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:12:55Z",
+  "generated": "2026-12-08T04:12:18Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -13,16 +13,16 @@
       "blurb": "Fresh arrivals are on the way! New Jellycat toys and Amuseables are getting ready for their big debut. Keep your eyes peeled…",
       "productUrl": "https://us.jellycat.com/collections/coming-soon",
       "releaseDate": null,
-      "revealedCount": 19,
+      "revealedCount": 18,
       "gallery": [
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/51714/VAL2DD__87463.1763987166.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2167/54608/A4SMTH__16033.1796259305.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2168/54595/STH4SKIP__66734.1796259291.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2169/54612/PDL6DOG__86447.1796259308.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2170/54583/MP4SKIP__31208.1796259281.jpg"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2170/54583/MP4SKIP__31208.1796259281.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2171/54587/CMF4SKIP__46675.1796259285.jpg"
       ],
-      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg"
+      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/51714/VAL2DD__87463.1763987166.jpg"
     },
     {
       "code": "new",
@@ -62,23 +62,6 @@
     }
   ],
   "reveals": [
-    {
-      "id": 1437,
-      "fullName": "Yummy Bunny",
-      "name": "Yummy Bunny",
-      "version": "Coming soon",
-      "rarity": "Preview",
-      "setCode": "coming-soon",
-      "setName": "Coming Soon",
-      "story": "All Soft Toys",
-      "type": "Soft Toy",
-      "color": "",
-      "sku": "YUMMY_BUNNY",
-      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1437/46426/YUM6MINB__15698.1794323918.jpg",
-      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1437/46426/YUM6MINB__15698.1794323918.jpg",
-      "url": "https://us.jellycat.com/yummy-bunny/",
-      "blurb": "Yummy Bunny Mint is full of curiosity, and so cute you won't want to leave them anywhere! In ruffled, mint-green fur..."
-    },
     {
       "id": 1918,
       "fullName": "Heart Dragon",
@@ -1051,14 +1034,6 @@
   ],
   "news": [
     {
-      "title": "Yummy Bunny",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Yummy Bunny Mint is full of curiosity, and so cute you won't want to leave them anywhere! In ruffled, mint-green fur...",
-      "url": "https://us.jellycat.com/yummy-bunny/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1437/46426/YUM6MINB__15698.1794323918.jpg"
-    },
-    {
       "title": "Heart Dragon",
       "date": "",
       "category": "New Arrivals",
@@ -1145,6 +1120,14 @@
       "summary": "Bramwell Ram has it all: formidable strength, rugged good looks, rock-climbing finesse... he’s rather sheepish about...",
       "url": "https://us.jellycat.com/bramwell-ram/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2176/54571/GT3CHE__81969.1796259269.jpg"
+    },
+    {
+      "title": "Luxe Bunny Phillipa",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "There are few as effortlessly elegant as Luxe Bunny Phillipa – and with a flair for bedazzling, she’s assisting Yummy...",
+      "url": "https://us.jellycat.com/luxe-bunny-phillipa/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2177/54575/BAS3FLUFF__43760.1796259273.jpg"
     }
   ],
   "leaks": [
