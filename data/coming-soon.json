@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T04:12:18Z",
+  "generated": "2026-12-10T05:26:37Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -13,16 +13,16 @@
       "blurb": "Fresh arrivals are on the way! New Jellycat toys and Amuseables are getting ready for their big debut. Keep your eyes peeled…",
       "productUrl": "https://us.jellycat.com/collections/coming-soon",
       "releaseDate": null,
-      "revealedCount": 18,
+      "revealedCount": 19,
       "gallery": [
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/51714/VAL2DD__87463.1763987166.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2167/54608/A4SMTH__16033.1796259305.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2168/54595/STH4SKIP__66734.1796259291.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2169/54612/PDL6DOG__86447.1796259308.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2170/54583/MP4SKIP__31208.1796259281.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2171/54587/CMF4SKIP__46675.1796259285.jpg"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2170/54583/MP4SKIP__31208.1796259281.jpg"
       ],
-      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/51714/VAL2DD__87463.1763987166.jpg"
+      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg"
     },
     {
       "code": "new",
@@ -49,12 +49,12 @@
       "blurb": "Jellycat favorites return. From long-missed soft toys to popular Amuseables, these companions won’t stay for long – catch them before they’re gone again!",
       "productUrl": "https://us.jellycat.com/collections/back-in-stock",
       "releaseDate": null,
-      "revealedCount": 28,
+      "revealedCount": 29,
       "gallery": [
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/114/40944/A6BE__18474.1727974965.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/126/53897/A2BC__75820.1789644375.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/138/51531/A2CL__83625.1762489562.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/163/48556/A2SCL__15428.1749467849.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/221/48660/A6COFC__39853.1732743445.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/237/48696/A6PE__41727.1749765441.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/290/41297/AS6T__00675.1727975411.jpg"
       ],
@@ -62,6 +62,23 @@
     }
   ],
   "reveals": [
+    {
+      "id": 1688,
+      "fullName": "Bashful Bunny 'Peony'",
+      "name": "Bashful Bunny 'Peony'",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Collections",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BB6PEO",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1688/49320/BB6PEO__29666.1734429903.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg",
+      "url": "https://us.jellycat.com/bashful-bunny-peony/",
+      "blurb": "Bashful Bunny ‘Peony’ is a sweet spring softie. Our iconic Bashful Cream Bunny is a lop-eared lovey with a pink..."
+    },
     {
       "id": 1918,
       "fullName": "Heart Dragon",
@@ -1034,6 +1051,14 @@
   ],
   "news": [
     {
+      "title": "Bashful Bunny 'Peony'",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Bashful Bunny ‘Peony’ is a sweet spring softie. Our iconic Bashful Cream Bunny is a lop-eared lovey with a pink...",
+      "url": "https://us.jellycat.com/bashful-bunny-peony/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1688/49320/BB6PEO__29666.1734429903.jpg"
+    },
+    {
       "title": "Heart Dragon",
       "date": "",
       "category": "New Arrivals",
@@ -1120,14 +1145,6 @@
       "summary": "Bramwell Ram has it all: formidable strength, rugged good looks, rock-climbing finesse... he’s rather sheepish about...",
       "url": "https://us.jellycat.com/bramwell-ram/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2176/54571/GT3CHE__81969.1796259269.jpg"
-    },
-    {
-      "title": "Luxe Bunny Phillipa",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "There are few as effortlessly elegant as Luxe Bunny Phillipa – and with a flair for bedazzling, she’s assisting Yummy...",
-      "url": "https://us.jellycat.com/luxe-bunny-phillipa/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2177/54575/BAS3FLUFF__43760.1796259273.jpg"
     }
   ],
   "leaks": [
