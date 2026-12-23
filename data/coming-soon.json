@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:29:05Z",
+  "generated": "2026-12-23T20:24:33Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -26,14 +26,14 @@
       "releaseDate": null,
       "revealedCount": 42,
       "gallery": [
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/54790/VAL2DD__76550.1797547588.png",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2086/53759/A2SBOOT__19472.1787753488.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2088/53783/A4BCBG__57806.1787753522.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2090/53735/A4MITT__47638.1787753556.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2092/54681/A4VINC__90507.1797517183.png"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2094/53725/ASP1B__88900.1787748395.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2096/53824/BCP4PP__24516.1787758004.jpg"
       ],
-      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg"
+      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/54790/VAL2DD__76550.1797547588.png"
     },
     {
       "code": "back-in-stock",
@@ -42,7 +42,7 @@
       "blurb": "Jellycat favorites return. From long-missed soft toys to popular Amuseables, these companions won’t stay for long – catch them before they’re gone again!",
       "productUrl": "https://us.jellycat.com/collections/back-in-stock",
       "releaseDate": null,
-      "revealedCount": 23,
+      "revealedCount": 22,
       "gallery": [
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/114/40944/A6BE__18474.1727974965.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/126/53897/A2BC__75820.1789644375.jpg",
@@ -55,23 +55,6 @@
     }
   ],
   "reveals": [
-    {
-      "id": 1688,
-      "fullName": "Bashful Bunny 'Peony'",
-      "name": "Bashful Bunny 'Peony'",
-      "version": "New",
-      "rarity": "New",
-      "setCode": "new",
-      "setName": "New Arrivals",
-      "story": "All Soft Toys",
-      "type": "Soft Toy",
-      "color": "",
-      "sku": "BB6PEO",
-      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1688/49320/BB6PEO__29666.1734429903.jpg",
-      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1688/49320/BB6PEO__29666.1734429903.jpg",
-      "url": "https://us.jellycat.com/bashful-bunny-peony/",
-      "blurb": "There’s a good reason Bashful Bunny 'Peony' holds this particular bloom: few flowers are quite so versatile.Peonies can..."
-    },
     {
       "id": 1918,
       "fullName": "Heart Dragon",
@@ -139,23 +122,6 @@
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2090/53735/A4MITT__47638.1787753556.jpg",
       "url": "https://us.jellycat.com/amuseables-fitswell-mitten/",
       "blurb": "Amuseables Fitswell Mitten loves nothing better than to hang loose with her best friends, Amuseables Perta Snow Boot..."
-    },
-    {
-      "id": 2092,
-      "fullName": "Amuseables Mullover Spiced Drink",
-      "name": "Amuseables Mullover Spiced Drink",
-      "version": "New",
-      "rarity": "New",
-      "setCode": "new",
-      "setName": "New Arrivals",
-      "story": "All Soft Toys",
-      "type": "Soft Toy",
-      "color": "",
-      "sku": "A4VINC",
-      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2092/54681/A4VINC__90507.1797517183.png",
-      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2092/54681/A4VINC__90507.1797517183.png",
-      "url": "https://us.jellycat.com/amuseables-mullover-spiced-drink/",
-      "blurb": "Whenever Mullover Spiced Drink needs some quiet, he grabs his snowboard and heads to one of the less crowded slopes..."
     },
     {
       "id": 2094,
@@ -768,17 +734,43 @@
       "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2171/54754/CMF4SKIP__62126.1797547360.png",
       "url": "https://us.jellycat.com/skipson-lamb-comforter/",
       "blurb": "Inspired by Skipson Lamb himself, the Skipson Lamb Comforter is ready to nuzzle into when little adventure-seekers are..."
+    },
+    {
+      "id": 2172,
+      "fullName": "Skipson Lamb Blankie",
+      "name": "Skipson Lamb Blankie",
+      "version": "New",
+      "rarity": "New",
+      "setCode": "new",
+      "setName": "New Arrivals",
+      "story": "All Baby",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BLNK2SKIP",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2172/54749/BLNK2SKIP__13416.1797547347.png",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2172/54749/BLNK2SKIP__13416.1797547347.png",
+      "url": "https://us.jellycat.com/skipson-lamb-blankie/",
+      "blurb": "The Skipson Lamb Blankie stands out from the flock for good reason!A gentle nod to the dreamy Jellycat whose idea of..."
+    },
+    {
+      "id": 2173,
+      "fullName": "Skipson Lamb Ring Rattle",
+      "name": "Skipson Lamb Ring Rattle",
+      "version": "New",
+      "rarity": "New",
+      "setCode": "new",
+      "setName": "New Arrivals",
+      "story": "All Baby",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BRR4SKIP",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2173/54744/BRR4SKIP__16013.1797547337.png",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2173/54744/BRR4SKIP__16013.1797547337.png",
+      "url": "https://us.jellycat.com/skipson-lamb-ring-rattle/",
+      "blurb": "Less rock and roll, more gentle rhythm, the Skipson Lamb Ring Rattle gives little ones an opportunity to explore the..."
     }
   ],
   "news": [
-    {
-      "title": "Bashful Bunny 'Peony'",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "There’s a good reason Bashful Bunny 'Peony' holds this particular bloom: few flowers are quite so versatile.Peonies can...",
-      "url": "https://us.jellycat.com/bashful-bunny-peony/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1688/49320/BB6PEO__29666.1734429903.jpg"
-    },
     {
       "title": "Heart Dragon",
       "date": "",
@@ -810,14 +802,6 @@
       "summary": "Amuseables Fitswell Mitten loves nothing better than to hang loose with her best friends, Amuseables Perta Snow Boot...",
       "url": "https://us.jellycat.com/amuseables-fitswell-mitten/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2090/53735/A4MITT__47638.1787753556.jpg"
-    },
-    {
-      "title": "Amuseables Mullover Spiced Drink",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Whenever Mullover Spiced Drink needs some quiet, he grabs his snowboard and heads to one of the less crowded slopes...",
-      "url": "https://us.jellycat.com/amuseables-mullover-spiced-drink/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2092/54681/A4VINC__90507.1797517183.png"
     },
     {
       "title": "Bizzlestomp Bear",
@@ -866,6 +850,22 @@
       "summary": "Styled in the same pastel hue as Leola Bear herself, the Leola Bear Blankie pairs a cosy blanket with gentle paws and...",
       "url": "https://us.jellycat.com/leola-bear-blankie/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2109/53911/BLNK4BARL__42534.1789679118.png"
+    },
+    {
+      "title": "Leola Bear Ring Rattle",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "A stylistic nod to Leola Bear herself – the artistic Jellycat behind all of Bartholomew Bear’s costumes – the Leola...",
+      "url": "https://us.jellycat.com/leola-bear-ring-rattle/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2110/53917/BARL4RR__87435.1789679127.png"
+    },
+    {
+      "title": "Leola Bear Soother",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Influenced by Leola Bear's love of exploring new places for creative inspiration, the Leola Bear Soother features a...",
+      "url": "https://us.jellycat.com/leola-bear-soother/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2111/53922/STH4BARL__11274.1789679134.png"
     }
   ],
   "leaks": [
