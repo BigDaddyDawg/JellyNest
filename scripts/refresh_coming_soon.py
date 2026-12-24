@@ -158,14 +158,15 @@ def slim_from_node(node: dict, set_code: str, set_name: str) -> dict | None:
 
 
 CATEGORY_PRODUCTS = """
-query ($id: Int!) {
+query ($id: Int!, $cursor: String) {
   site {
     category(entityId: $id) {
       entityId
       name
       path
       description
-      products(first: 50) {
+      products(first: 50, after: $cursor) {
+        pageInfo { hasNextPage endCursor }
         edges {
           node {
             entityId
@@ -182,6 +183,25 @@ query ($id: Int!) {
   }
 }
 """
+
+
+def fetch_category(token: str, cat_id: int) -> tuple[dict, list[dict]]:
+    """Return a category and all of its product nodes, newest first."""
+    nodes: list[dict] = []
+    cursor = None
+    while True:
+        payload = gql(token, CATEGORY_PRODUCTS, {"id": cat_id, "cursor": cursor})
+        cat = payload["data"]["site"]["category"]
+        conn = cat.get("products") or {}
+        nodes.extend(edge["node"] for edge in conn.get("edges") or [])
+        info = conn.get("pageInfo") or {}
+        if not info.get("hasNextPage"):
+            break
+        cursor = info.get("endCursor")
+        time.sleep(0.12)
+    # The store returns oldest first; higher ids are newer listings.
+    nodes.sort(key=lambda n: n.get("entityId") or 0, reverse=True)
+    return cat, nodes
 
 
 def enrich_horizon(token: str, tree: list[dict]) -> tuple[list[dict], list[dict]]:
@@ -204,11 +224,10 @@ def enrich_horizon(token: str, tree: list[dict]) -> tuple[list[dict], list[dict]
             print(f"  missing category for {entry['path']}")
             upcoming.append(item)
             continue
-        payload = gql(token, CATEGORY_PRODUCTS, {"id": cat_id})
-        cat = payload["data"]["site"]["category"]
+        cat, nodes = fetch_category(token, cat_id)
         products = []
-        for edge in (cat.get("products") or {}).get("edges") or []:
-            slim = slim_from_node(edge["node"], entry["code"], entry["name"])
+        for node in nodes:
+            slim = slim_from_node(node, entry["code"], entry["name"])
             if slim:
                 products.append(slim)
         item["revealedCount"] = len(products)
