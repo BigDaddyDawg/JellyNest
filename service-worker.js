@@ -1,11 +1,12 @@
-const CACHE_NAME = "jellynest-static-v17";
-const ASSET_V = "17";
+const CACHE_NAME = "jellynest-static-v18";
+const ASSET_V = "18";
 const CORE_ASSETS = [
   "./",
   "index.html",
   `styles.css?v=${ASSET_V}`,
   `app.js?v=${ASSET_V}`,
   `family-vault-config.js?v=${ASSET_V}`,
+  `family-vault-auth.js?v=${ASSET_V}`,
   `family-list-sync.js?v=${ASSET_V}`,
   `manifest.webmanifest?v=${ASSET_V}`,
   `icon.svg?v=${ASSET_V}`,
