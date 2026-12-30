@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:09:17Z",
+  "generated": "2026-12-30T23:52:11Z",
   "sources": {
     "catalogue": "https://us.jellycat.com",
     "news": "https://www.jellycat.com/jelly-journal/",
@@ -13,9 +13,16 @@
       "blurb": "Fresh arrivals are on the way! New Jellycat toys and Amuseables are getting ready for their big debut. Keep your eyes peeled…",
       "productUrl": "https://us.jellycat.com/collections/coming-soon",
       "releaseDate": null,
-      "revealedCount": 0,
-      "gallery": [],
-      "heroImage": null
+      "revealedCount": 9,
+      "gallery": [
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2192/54853/A2DUMB__68018.1798640757.png",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2191/54827/BARM6BUN__90146.1798587451.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2190/54842/BAH2SPB__36383.1798587469.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2189/54847/A6TRAC__60252.1798587474.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2188/54837/BAS3MOT__64345.1798587463.jpg",
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2187/54832/A6PFL__03146.1798587458.jpg"
+      ],
+      "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2192/54853/A2DUMB__68018.1798640757.png"
     },
     {
       "code": "new",
@@ -42,19 +49,172 @@
       "blurb": "Jellycat favorites return. From long-missed soft toys to popular Amuseables, these companions won’t stay for long – catch them before they’re gone again!",
       "productUrl": "https://us.jellycat.com/collections/back-in-stock",
       "releaseDate": null,
-      "revealedCount": 22,
+      "revealedCount": 20,
       "gallery": [
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/54790/VAL2DD__76550.1797547588.png",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1887/51133/A4CFN__95365.1755199426.png",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1882/51343/A4LTS__39038.1756728320.png",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1815/50875/A6PST__52631.1752858233.jpg",
         "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1808/53607/CTM3B__47975.1785194765.jpg",
-        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1759/49627/A4SDG__40374.1741618091.jpg"
+        "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1734/49486/A6TAF__38110.1738932763.jpg"
       ],
       "heroImage": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1918/54790/VAL2DD__76550.1797547588.png"
     }
   ],
   "reveals": [
+    {
+      "id": 2192,
+      "fullName": "Amuseables Sports Dumbbell",
+      "name": "Amuseables Sports Dumbbell",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "A2DUMB",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2192/54853/A2DUMB__68018.1798640757.png",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2192/54853/A2DUMB__68018.1798640757.png",
+      "url": "https://us.jellycat.com/amuseables-sports-dumbbell/",
+      "blurb": "Amuseables Sports Dumbbell is a pillar of strength for his friends.He’s always there to lift their spirits, happy to..."
+    },
+    {
+      "id": 2191,
+      "fullName": "Bartholomew Bear Junior 'Bunny'",
+      "name": "Bartholomew Bear Junior 'Bunny'",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BARM6BUN",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2191/54827/BARM6BUN__90146.1798587451.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2191/54827/BARM6BUN__90146.1798587451.jpg",
+      "url": "https://us.jellycat.com/bartholomew-bear-junior-bunny/",
+      "blurb": "Bartholomew Bear Junior has always loved dressing up! So, he’s hopping with excitement that his cousin, Leola Bear, has..."
+    },
+    {
+      "id": 2190,
+      "fullName": "Luxe Bunny Lapinelle",
+      "name": "Luxe Bunny Lapinelle",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BAH2SPB",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2190/54842/BAH2SPB__36383.1798587469.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2190/54842/BAH2SPB__36383.1798587469.jpg",
+      "url": "https://us.jellycat.com/luxe-bunny-lapinelle/",
+      "blurb": "With dots on her fur and stars in her eyes, Luxe Bunny Lapinelle is ready for the big time! After years trying to make..."
+    },
+    {
+      "id": 2189,
+      "fullName": "Amuseables Cuppacino",
+      "name": "Amuseables Cuppacino",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "A6TRAC",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2189/54847/A6TRAC__60252.1798587474.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2189/54847/A6TRAC__60252.1798587474.jpg",
+      "url": "https://us.jellycat.com/amuseables-cuppacino/",
+      "blurb": "Amuseables Cuppacino can’t help himself – the moment a scrap of hot gossip drifts within earshot, he finds it hard to..."
+    },
+    {
+      "id": 2188,
+      "fullName": "Luxe Bunny Muddlehop",
+      "name": "Luxe Bunny Muddlehop",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BAS3MOT",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2188/54837/BAS3MOT__64345.1798587463.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2188/54837/BAS3MOT__64345.1798587463.jpg",
+      "url": "https://us.jellycat.com/luxe-bunny-muddlehop/",
+      "blurb": "Luxe Bunny Muddlehop is the music journalist du jour. If there’s a hotly anticipated album release or a secret gig in..."
+    },
+    {
+      "id": 2187,
+      "fullName": "Amuseables Peanut 'Flight Mode'",
+      "name": "Amuseables Peanut 'Flight Mode'",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "A6PFL",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2187/54832/A6PFL__03146.1798587458.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2187/54832/A6PFL__03146.1798587458.jpg",
+      "url": "https://us.jellycat.com/amuseables-peanut-flight-mode/",
+      "blurb": "Amuseables Peanut isn’t exactly known for being peaceful – but in flight mode, this bundle of energy is out for the..."
+    },
+    {
+      "id": 2186,
+      "fullName": "Amuseables Melbie Peach Cake",
+      "name": "Amuseables Melbie Peach Cake",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "Coming Soon",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "A2PEAC",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2186/54819/A2PEAC__62910.1797611063.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2186/54819/A2PEAC__62910.1797611063.jpg",
+      "url": "https://us.jellycat.com/amuseables-melbie-peach-cake",
+      "blurb": "Amuseables Melbie Peach Cake is hard-working. Fun. Immaculately presented. And bursting with fresh ideas. Of course she..."
+    },
+    {
+      "id": 2082,
+      "fullName": "Bashful Bunny Junior",
+      "name": "Bashful Bunny Junior",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "All Baby",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "BASJ6BC",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2082/53658/BASJ6BC__41174.1785756365.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/2082/53658/BASJ6BC__41174.1785756365.jpg",
+      "url": "https://us.jellycat.com/bashful-bunny-junior/",
+      "blurb": "Meet the junior version of our beloved Bashful Bunny, just as brave and adventurous as her grown-up self (and still..."
+    },
+    {
+      "id": 1718,
+      "fullName": "Amuseables Sports Kettlebell",
+      "name": "Amuseables Sports Kettlebell",
+      "version": "Coming soon",
+      "rarity": "Preview",
+      "setCode": "coming-soon",
+      "setName": "Coming Soon",
+      "story": "All Soft Toys",
+      "type": "Soft Toy",
+      "color": "",
+      "sku": "AS2KET",
+      "thumb": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1718/49440/AS2KET__95323.1736177969.jpg",
+      "full": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/original/products/1718/49440/AS2KET__95323.1736177969.jpg",
+      "url": "https://us.jellycat.com/amuseables-sports-kettlebell/",
+      "blurb": "Contrary to popular belief, Amuseables Sports Kettlebell isn’t here to be lifted – he’s here to lift you!With a soft..."
+    },
     {
       "id": 2184,
       "fullName": "Vallay Sheep",
@@ -1027,6 +1187,78 @@
   ],
   "news": [
     {
+      "title": "Amuseables Sports Dumbbell",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Amuseables Sports Dumbbell is a pillar of strength for his friends.He’s always there to lift their spirits, happy to...",
+      "url": "https://us.jellycat.com/amuseables-sports-dumbbell/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2192/54853/A2DUMB__68018.1798640757.png"
+    },
+    {
+      "title": "Bartholomew Bear Junior 'Bunny'",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Bartholomew Bear Junior has always loved dressing up! So, he’s hopping with excitement that his cousin, Leola Bear, has...",
+      "url": "https://us.jellycat.com/bartholomew-bear-junior-bunny/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2191/54827/BARM6BUN__90146.1798587451.jpg"
+    },
+    {
+      "title": "Luxe Bunny Lapinelle",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "With dots on her fur and stars in her eyes, Luxe Bunny Lapinelle is ready for the big time! After years trying to make...",
+      "url": "https://us.jellycat.com/luxe-bunny-lapinelle/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2190/54842/BAH2SPB__36383.1798587469.jpg"
+    },
+    {
+      "title": "Amuseables Cuppacino",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Amuseables Cuppacino can’t help himself – the moment a scrap of hot gossip drifts within earshot, he finds it hard to...",
+      "url": "https://us.jellycat.com/amuseables-cuppacino/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2189/54847/A6TRAC__60252.1798587474.jpg"
+    },
+    {
+      "title": "Luxe Bunny Muddlehop",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Luxe Bunny Muddlehop is the music journalist du jour. If there’s a hotly anticipated album release or a secret gig in...",
+      "url": "https://us.jellycat.com/luxe-bunny-muddlehop/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2188/54837/BAS3MOT__64345.1798587463.jpg"
+    },
+    {
+      "title": "Amuseables Peanut 'Flight Mode'",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Amuseables Peanut isn’t exactly known for being peaceful – but in flight mode, this bundle of energy is out for the...",
+      "url": "https://us.jellycat.com/amuseables-peanut-flight-mode/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2187/54832/A6PFL__03146.1798587458.jpg"
+    },
+    {
+      "title": "Amuseables Melbie Peach Cake",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Amuseables Melbie Peach Cake is hard-working. Fun. Immaculately presented. And bursting with fresh ideas. Of course she...",
+      "url": "https://us.jellycat.com/amuseables-melbie-peach-cake",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2186/54819/A2PEAC__62910.1797611063.jpg"
+    },
+    {
+      "title": "Bashful Bunny Junior",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Meet the junior version of our beloved Bashful Bunny, just as brave and adventurous as her grown-up self (and still...",
+      "url": "https://us.jellycat.com/bashful-bunny-junior/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2082/53658/BASJ6BC__41174.1785756365.jpg"
+    },
+    {
+      "title": "Amuseables Sports Kettlebell",
+      "date": "",
+      "category": "New Arrivals",
+      "summary": "Contrary to popular belief, Amuseables Sports Kettlebell isn’t here to be lifted – he’s here to lift you!With a soft...",
+      "url": "https://us.jellycat.com/amuseables-sports-kettlebell/",
+      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/1718/49440/AS2KET__95323.1736177969.jpg"
+    },
+    {
       "title": "Vallay Sheep",
       "date": "",
       "category": "New Arrivals",
@@ -1049,78 +1281,6 @@
       "summary": "Amuseables Croque Madame may be self-sufficient, but she’s still rather glad she found someone like Croque Monsieur.At...",
       "url": "https://us.jellycat.com/amuseables-croque-madame/",
       "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2182/54764/A4CRMD__62815.1797547378.png"
-    },
-    {
-      "title": "Patchmore Bunny",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Patchmore Bunny is an artiste in search of her next muse! Her studio is currently full of extravagantly painted...",
-      "url": "https://us.jellycat.com/patchmore-bunny/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2181/54704/BAS3PWV__93172.1797547263.png"
-    },
-    {
-      "title": "Amuseables Sapphire Ring",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "As a strong, independent woman, Amuseables Sapphire Ring has proposals down to a fine art.“Let’s eat at that cosy cafe...",
-      "url": "https://us.jellycat.com/amuseables-sapphire-ring/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2179/54785/A2RING__57971.1797547450.png"
-    },
-    {
-      "title": "Amuseables Croque Monsieur",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Happy-go-lucky Amuseables Croque Monsieur adores his better half, Croque Madame.They met at university and have been...",
-      "url": "https://us.jellycat.com/amuseables-croque-monsieur/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2178/54734/A4CRMR__87841.1797547319.png"
-    },
-    {
-      "title": "Luxe Bunny Phillipa",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "There are few as effortlessly elegant as Luxe Bunny Phillipa – and with a flair for bedazzling, she’s assisting Yummy...",
-      "url": "https://us.jellycat.com/luxe-bunny-phillipa/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2177/54780/BAS3FLUFF__64629.1797547441.png"
-    },
-    {
-      "title": "Bramwell Ram",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Bramwell Ram has it all: formidable strength, rugged good looks, rock-climbing finesse... he’s rather sheepish about...",
-      "url": "https://us.jellycat.com/bramwell-ram/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2176/54739/GT3CHE__90045.1797547328.png"
-    },
-    {
-      "title": "Bartholomew Bear 'Cherry'",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Bartholomew Bear keeps being told he’s a muse (although he’s still not quite sure what it means – that he’s amusing?)...",
-      "url": "https://us.jellycat.com/bartholomew-bear-cherry/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2175/54796/BARM2CH__43809.1797547598.png"
-    },
-    {
-      "title": "Schmoo Poodle",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Haute cuisine, canapés, chienpagne mocktails... Schmoo Poodle’s heard them all described as the height of...",
-      "url": "https://us.jellycat.com/schmoo-poodle/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2174/54724/PDL3DOG__58301.1797547299.png"
-    },
-    {
-      "title": "Skipson Lamb Ring Rattle",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "Less rock and roll, more gentle rhythm, the Skipson Lamb Ring Rattle gives little ones an opportunity to explore the...",
-      "url": "https://us.jellycat.com/skipson-lamb-ring-rattle/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2173/54744/BRR4SKIP__16013.1797547337.png"
-    },
-    {
-      "title": "Skipson Lamb Blankie",
-      "date": "",
-      "category": "New Arrivals",
-      "summary": "The Skipson Lamb Blankie stands out from the flock for good reason!A gentle nod to the dreamy Jellycat whose idea of...",
-      "url": "https://us.jellycat.com/skipson-lamb-blankie/",
-      "image": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/images/stencil/500w/products/2172/54749/BLNK2SKIP__13416.1797547347.png"
     }
   ],
   "leaks": [
